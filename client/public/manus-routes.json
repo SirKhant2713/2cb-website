@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"2 Cents Builds — Home"},{"path":"/catalog","title":"Product Catalog"},{"path":"/product/:id","title":"Product Detail"},{"path":"/build","title":"PC Build Enquiry"},{"path":"/contact","title":"Contact 2CB"},{"path":"/admin","title":"Admin Access"}]}
